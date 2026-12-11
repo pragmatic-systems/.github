@@ -12,8 +12,8 @@ LLMs are a force multiplier, not a replacement. My personal workflow relies on l
 * Communication: All human.
 
 ## Projects
-### [Pi Agent Sandbox](https://github.com/pragmatic-systems/Pragmatic.AgentSandbox)
-A hardened, locked-down Docker environment for the Pi agent harness. Designed to provide a secure, reproducible developer tool chain with baked in agent.
+### [Agent Sandbox](https://github.com/pragmatic-systems/Pragmatic.AgentSandbox)
+A hardened, locked-down Docker environment for Pi and Github Agent harnesses. Designed to provide a secure, reproducible developer tool chain with baked in agent hosting.
 
 ### [CakeCI](https://github.com/pragmatic-systems/Pragmatic.CakeCI)
 Platform agnostic CI / CD tool chain built in .Net Cake that can be run locally, or through GitHub, Jenkins, CircleCI. Dog-foods itself to verify, test and publish its own packages.
